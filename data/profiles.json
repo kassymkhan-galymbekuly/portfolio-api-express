@@ -1,0 +1,9 @@
+[
+  {
+    "id": "1",
+    "name": "Ali",
+    "email": "dias@example.com",
+    "title": "Backend Developer",
+    "bio": "Building REST APIs with Express."
+  }
+]
