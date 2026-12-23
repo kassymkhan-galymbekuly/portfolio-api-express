@@ -64,7 +64,7 @@ Instead of putting all code inside `app.js`, I separated the project into layers
 ![GET profile by ID](https://github.com/kassymkhan-galymbekuly/portfolio-api-express/blob/main/screenshots/getbyid200.png)
 
 ### 3. GET Nonexistent Profile (`GET /api/profiles/999`) — 404 Not Found
-![GET nonexistent profile](https://github.com/kassymkhan-galymbekuly/portfolio-api-express/blob/main/screenshots/getbyid400.png)
+![GET nonexistent profile](https://github.com/kassymkhan-galymbekuly/portfolio-api-express/blob/main/screenshots/getbyid404.png)
 
 ### 4. POST Create Profile (`POST /api/profiles`) — 201 Created
 ![POST create profile](https://github.com/kassymkhan-galymbekuly/portfolio-api-express/blob/main/screenshots/postcreateprofile201.png)
