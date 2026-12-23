@@ -58,25 +58,25 @@ Instead of putting all code inside `app.js`, I separated the project into layers
 ## Postman Testing Results
 
 ### 1. GET All Profiles (`GET /api/profiles`) — 200 OK
-![GET all profiles](screenshots/Screenshot%20(24).png)
+![GET all profiles](![alt text](https://github.com/kassymkhan-galymbekuly/portfolio-api-express/blob/main/screenshots/get200.png))
 
 ### 2. GET Profile by ID (`GET /api/profiles/1`) — 200 OK
-![GET profile by ID](screenshots/Screenshot%20(25).png)
+![GET profile by ID](![alt text](https://github.com/kassymkhan-galymbekuly/portfolio-api-express/blob/main/screenshots/getbyid200.png))
 
 ### 3. GET Nonexistent Profile (`GET /api/profiles/999`) — 404 Not Found
-![GET nonexistent profile](screenshots/Screenshot%20(26).png)
+![GET nonexistent profile](![alt text](https://github.com/kassymkhan-galymbekuly/portfolio-api-express/blob/main/screenshots/getbyid400.png))
 
 ### 4. POST Create Profile (`POST /api/profiles`) — 201 Created
-![POST create profile](screenshots/Screenshot%20(27).png)
+![POST create profile](![alt text](https://github.com/kassymkhan-galymbekuly/portfolio-api-express/blob/main/screenshots/postcreateprofile201.png))
 
 ### 5. POST Invalid / Empty Body (`POST /api/profiles`) — 400 Bad Request
-![POST validation error](screenshots/Screenshot%20(28).png)
+![POST validation error](![alt text](https://github.com/kassymkhan-galymbekuly/portfolio-api-express/blob/main/screenshots/postcreateprofile400.png))
 
 ### 6. PUT Update Profile (`PUT /api/profiles/1`) — 200 OK
-![PUT update profile](screenshots/Screenshot%20(29).png)
+![PUT update profile](![alt text](https://github.com/kassymkhan-galymbekuly/portfolio-api-express/blob/main/screenshots/put200.png))
 
 ### 7. DELETE Profile (`DELETE /api/profiles/2`) — 200 OK
-![DELETE profile](screenshots/Screenshot%20(30).png)
+![DELETE profile](![alt text](https://github.com/kassymkhan-galymbekuly/portfolio-api-express/blob/main/screenshots/delete200.png))
 
 ## Summary
 
